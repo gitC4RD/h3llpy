@@ -35,5 +35,6 @@ const rest = new REST().setToken(token);
 		console.log(`Successfully reloaded ${data.length} application (/) commands.`);
 	} catch (error) {
 		console.error(error);
+		process.exitCode = 1;
 	}
 })();
