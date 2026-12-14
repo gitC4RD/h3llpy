@@ -1,0 +1,21 @@
+{
+  "token": "MTM0MTY2MTQ4NjcxOTgyODA1OQ.GTZowJ.gZCdzi5j__JEfONAspWnvn8BjfWFNw6uVKlAqc",
+  "clientId": "1341661486719828059",
+  "guildId": "1248851877135913063",
+  "status": "Online",
+  "activity": "WATCHING YOU",
+  "prefix": "!",
+  "logChannelId": "1248872215345369168",
+  "detection": {
+    "timeWindowMs": 30000,
+    "minChannels": 3,
+    "minDuplicates": 2
+  },
+  "actions": {
+    "deleteMessages": true,
+    "kickMember": true,
+    "sendLogReport": true
+  },
+  "ignoredRoles": [],
+  "ignoredChannels": []
+}
