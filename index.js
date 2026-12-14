@@ -17,6 +17,10 @@ const {
 } = require('discord.js');
 
 const config = require('./config.json');
+const token = process.env.DISCORD_TOKEN;
+if (!token) {
+    throw new Error('DISCORD_TOKEN is required. Set it in the environment; do not store it in config.json.');
+}
 const fs = require('fs');
 const path = require('path');
 const WikiFactsModule = require('./modules/wikiFactsModule');
@@ -200,4 +204,4 @@ fs.readdirSync(modulesDir)
     }
   });
 
-client.login(config.token);
+client.login(token);

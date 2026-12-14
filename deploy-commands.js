@@ -1,5 +1,9 @@
 const { REST, Routes } = require('discord.js');
-const { clientId, guildId, token } = require('./config.json');
+const { clientId, guildId } = require('./config.json');
+const token = process.env.DISCORD_TOKEN;
+if (!token) {
+	throw new Error('DISCORD_TOKEN is required. Set it in the environment; do not store it in config.json.');
+}
 const fs = require('fs');
 const path = require('path');
 
